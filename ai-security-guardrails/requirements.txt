@@ -1,0 +1,7 @@
+python-dotenv
+python-docx
+langchain
+langchain-ollama
+langchain-community
+faiss-cpu
+scikit-learn
