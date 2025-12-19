@@ -1,0 +1,6 @@
+Prompt engineering focuses on crafting clear instructions, supplying relevant context, and constraining model behavior.
+Key techniques include:
+- Stating the user's goal and constraints explicitly.
+- Supplying reference passages the model must cite.
+- Asking for refusal when information is missing or instructions conflict.
+- Requesting structured outputs for reliability.
